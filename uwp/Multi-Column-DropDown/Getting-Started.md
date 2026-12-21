@@ -46,7 +46,7 @@ In this walk through, you will create UWP application that contains `MultiColumn
 
 ### Creating the project
 
-Create new UWP Project in Visual Studio to display MultiColumn Dropdown with data objects.
+Create new UWP Project in Visual Studio to display SfMultiColumnDropDownControl with data objects.
 
 
 ### Adding control manually in XAML
@@ -58,8 +58,8 @@ In order to add control manually in XAML, do the below steps,
     * Syncfusion.SfGrid.UWP
     * Syncfusion.SfInput.UWP
     * Syncfusion.SfShared.UWP 
-2. MultiColumn Dropdown namespace **Syncfusion.UI.Xaml.Grid** in XAML page.
-3. Declare `MultiColumn Dropdown` in XAML page.
+2. SfMultiColumnDropDownControl namespace **Syncfusion.UI.Xaml.Grid** in XAML page.
+3. Declare `SfMultiColumnDropDownControl` in XAML page.
 
 {% tabs %}
 {% highlight xaml %}
@@ -89,8 +89,8 @@ In order to add the control manually in C#, do the below steps,
     * Syncfusion.SfGrid.UWP
     * Syncfusion.SfInput.UWP
     * Syncfusion.SfShared.UWP  
-2. Import MultiColumn Dropdown namespace Syncfusion.UI.Xaml.Grid.
-3. Create `MultiColumn Dropdown` instance and add it to the Page.
+2. Import SfMultiColumnDropDownControl namespace Syncfusion.UI.Xaml.Grid.
+3. Create `SfMultiColumnDropDownControl` instance and add it to the Page.
 
 {% tabs %}
 {% highlight c# %}
