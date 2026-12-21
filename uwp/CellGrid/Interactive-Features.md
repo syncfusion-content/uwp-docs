@@ -10,7 +10,7 @@ documentation: ug
 # Interactive Features in UWP Excel-like Grid
 
 The Excel-like Grid provides support to import the data from Excel using the `ImportFromExcel` method by passing the Excel file as `StorageFile`.
-This section explains interactive operations in the .
+This section explains interactive operations in the Excel-like Grid.
 
 ## Clipboard operations
 
