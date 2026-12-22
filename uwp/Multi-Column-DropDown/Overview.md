@@ -9,7 +9,7 @@ documentation: ug
 
 # About Syncfusion® UWP MultiColumn Dropdown Control.
 
-Syncfusion's MultiColumnDropDown control is combined with an Editor (TextBox Control) and powerful SfDataGrid (DataGrid Control) to search and select items by using the DropDownGrid. The Editor accepts free-flow text that is used to filter the DropDownGrid.
+Syncfusion's MultiColumn Dropdown control is combined with an Editor (TextBox Control) and powerful SfDataGrid (DataGrid Control) to search and select items by using the DropDownGrid. The Editor accepts free-flow text that is used to filter the DropDownGrid.
 
 Following are the key features of MultiColumn Dropdown
 

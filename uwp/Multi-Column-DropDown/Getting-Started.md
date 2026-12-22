@@ -24,7 +24,7 @@ You can [refer here](https://help.syncfusion.com/uwp/datagrid/getting-started) t
 
 ## Assembly deployment
 
-The following list of assemblies needs to be added as reference to use `MultiColumn Dropdown` control in any application,
+The following list of assemblies needs to be added as reference to use `SfMultiColumnDropDownControl` control in any application,
 
     * Syncfusion.Data.UWP
     * Syncfusion.SfGrid.UWP
@@ -33,7 +33,7 @@ The following list of assemblies needs to be added as reference to use `MultiCol
 
 ## Creating simple application with MultiColumn Dropdown
 
-In this walk through, you will create UWP application that contains `MultiColumn Dropdown`. 
+In this walk through, you will create UWP application that contains `SfMultiColumnDropDownControl`. 
 
 1. [Creating project](#Creating-the-project)
 2. [Adding control manually in XAML](#Adding-control-manually-in-xaml)
