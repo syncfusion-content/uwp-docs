@@ -18,7 +18,7 @@ This section explains the steps required to create a simple Pivot Client control
 
 1. Open Visual Studio IDE and select **File > New > Project** to open a new project dialog.
 
-2. Select **Installed > Templates > Visual C# > Windows > Universal > Blank APP(Universal Windows)** to create a new UWP application and name the project as "Pivot ClientDemo".
+2. Select **Installed > Templates > Visual C# > Windows > Universal > Blank APP(Universal Windows)** to create a new UWP application and name the project as "SfPivotClientDemo".
 
 The target version/minimum version dialog appears, in which you can change the target version of the application to **"Windows 10 (10.0; Build 10240)".**
 
