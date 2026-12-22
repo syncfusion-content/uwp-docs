@@ -302,19 +302,19 @@ Moves to the last visible cell of the current column. </td></tr>
 <tr>
 <td>
 CTRL+HOME</td><td>
-Moves to the beginning cell of a the Excel-like Grid. </td></tr>
+Moves to the beginning cell of the Excel-like Grid. </td></tr>
 <tr>
 <td>
 CTRL+END</td><td>
-Moves to the last cell of a the Excel-like Grid. </td></tr>
+Moves to the last cell of the Excel-like Grid. </td></tr>
 <tr>
 <td>
 ALT+PAGE UP</td><td>
-Moves one screen to the left in a the Excel-like Grid. </td></tr>
+Moves one screen to the left in the Excel-like Grid. </td></tr>
 <tr>
 <td>
 ALT+PAGE DOWN</td><td>
-Moves one screen to the right in a the Excel-like Grid. </td></tr>
+Moves one screen to the right in the Excel-like Grid. </td></tr>
 <tr>
 <td>
 CTRL + ARROW KEYS</td><td>
@@ -362,11 +362,11 @@ Extends the selection from the active cell to the first cell. </td></tr>
 <tr>
 <td>
 SHIFT+PAGE DOWN</td><td>
-Extends the selection down in a the Excel-like Grid. </td></tr>
+Extends the selection down in the Excel-like Grid. </td></tr>
 <tr>
 <td>
 SHIFT+PAGE UP</td><td>
-Extends the selection up in a the Excel-like Grid. </td></tr>
+Extends the selection up in the Excel-like Grid. </td></tr>
 </table>
 
 ## Touch Selection Attributes

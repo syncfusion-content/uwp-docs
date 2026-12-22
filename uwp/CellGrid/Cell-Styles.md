@@ -119,7 +119,7 @@ cellGrid.Model.ColStyles[4].Borders.All = new Pen(new SolidColorBrush(Colors.Gra
 {% endhighlight %}
 {% endtabs %}
 
-N> `RowColStylePrecedence` property of `GridStyleInfo` is for setting the priority to either row/column when both `RowStyles` and `ColStyles` are used the in Excel-like Grid. Default `PrecedenceStyle` is Row.
+N> `RowColStylePrecedence` property of `GridStyleInfo` is for setting the priority to either row/column when both `RowStyles` and `ColStyles` are used in the Excel-like Grid. Default `PrecedenceStyle` is Row.
 
 ## HeaderStyle
 
