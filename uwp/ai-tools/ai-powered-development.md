@@ -69,7 +69,7 @@ I need a Syncfusion UWP DataGrid component with the following specifications:
 - Implementation language: C# with XAML
 - Dependencies: Identify and use the correct from https://help.syncfusion.com/uwp/control-dependencies
 
-Reference: https://help.syncfusion.com/uwp/datagrid/getting-started
+Reference: https://help.syncfusion.com/grid-sdk/uwp/data-grid/getting-started
 ```
 
 ### IDE-Based AI
