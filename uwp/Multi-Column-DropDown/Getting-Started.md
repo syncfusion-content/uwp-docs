@@ -18,7 +18,7 @@ Features,
     * Ability to customize popup width, height and resize at runtime
     * Editor can be Read-only
     
-You can [refer here](https://help.syncfusion.com/uwp/datagrid/getting-started) to know more about `SfDataGrid`.
+You can [refer here](https://help.syncfusion.com/grid-sdk/uwp/data-grid/getting-started) to know more about `SfDataGrid`.
 
 ![MultiColumnDropDown - Getting Started](Getting-Started_images/Getting-Started_img1.png)
 
