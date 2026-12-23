@@ -47,7 +47,7 @@ If you are still unable to find the information that you are looking for in the 
 			GRIDS<br/><br/>
 		</td>
 		<td>
-			<a href="/uwp/datagrid/getting-started" aria-label="DataGrid getting started">SfDataGrid </a><br/><br/>
+			<a href="/grid-sdk/uwp/data-grid/getting-started" aria-label="DataGrid getting started">SfDataGrid </a><br/><br/>
 		</td>
 	</tr>
 	<tr>
