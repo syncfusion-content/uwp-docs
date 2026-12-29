@@ -67,7 +67,7 @@ Create a configuration file in your project folder to connect to the hosted serv
 // Create a `.vscode/mcp.json` file in your workspace:
 
 {
-  "servers": {
+  "mcpServers": {
     "sf-uwp-mcp": {
       "type": "http",
       "url": "https://mcp.syncfusion.com/mcp"
@@ -81,7 +81,7 @@ Create a configuration file in your project folder to connect to the hosted serv
 // For BoldCreate desktop application create a `.boldcreate/mcp.json` file in the root of your workspace:
 
 {
-  "servers": {
+  "mcpServers": {
     "sf-uwp-mcp": {
       "type": "http",
       "url": "https://mcp.syncfusion.com/mcp"
@@ -138,7 +138,7 @@ Create a configuration file in your project folder to install the local server f
 // Create a `.vscode/mcp.json` file in your workspace:
 
 {
-  "servers": {
+  "mcpServers": {
     "sf-uwp-mcp": {
       "type": "stdio",
       "command": "dnx",
@@ -159,7 +159,7 @@ Create a configuration file in your project folder to install the local server f
 // For BoldCreate desktop application create a `.boldcreate/mcp.json` file in the root of your workspace:
 
 {
-  "servers": {
+  "mcpServers": {
     "sf-uwp-mcp": {
       "type": "stdio",
       "command": "dnx",
@@ -236,7 +236,7 @@ You can install the Syncfusion UWP MCP server as a local tool without a global i
 
     ````json
     {
-      "servers": {
+      "mcpServers": {
         "sf-uwp-mcp": {
           "type": "stdio",
           "command": "dotnet",
