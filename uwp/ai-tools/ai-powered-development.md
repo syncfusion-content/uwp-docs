@@ -96,7 +96,11 @@ Install the MCP Server:
 **MCP Server**
 
 The MCP Server establishes a direct connection between your IDE-integrated AI and Syncfusion UWP documentation, enabling the AI to retrieve real-time information for unfamiliar controls. Using Retrieval-Augmented Generation (RAG), it injects relevant documentation into the AI's context to generate accurate and up-to-date code suggestions.
- 
+
+**Connection options**
+
+- **Remote HTTPS:** Connects to the hosted Syncfusion MCP Server through a Streamable HTTP endpoint. Along with documentation search, it provides package upgrade support through `get_upgrade_versions` and `get_upgrade_guide`, license management through `get_license_key` and `start_trial`, and the guided migration workflow through the `upgrade_syncfusion` prompt.
+- **STDIO:** Runs the Syncfusion UWP MCP NuGet tool locally through the MCP client configuration.
 
 **What you get:**
 - Complete documentation for all 145+ UWP controls
@@ -130,6 +134,7 @@ You are an expert in Syncfusion UWP controls written in C#.
 | Learning Syncfusion, exploring controls | Browser AI |
 | Quick code samples needed | Browser AI |
 | Building production features in the IDE | IDE AI + MCP Server |
+| Upgrading Syncfusion versions safely | IDE AI + MCP Server |
 | Building AI-powered tools | API + Web Search |
 
 ## Practical Examples
